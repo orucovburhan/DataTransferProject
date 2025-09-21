@@ -1,0 +1,14 @@
+/Users/burhanorucov/Documents/STEP/EntityFramework/DataTransferProject/DataTransferProject/bin/Debug/net9.0/DataTransferProject
+/Users/burhanorucov/Documents/STEP/EntityFramework/DataTransferProject/DataTransferProject/bin/Debug/net9.0/DataTransferProject.deps.json
+/Users/burhanorucov/Documents/STEP/EntityFramework/DataTransferProject/DataTransferProject/bin/Debug/net9.0/DataTransferProject.runtimeconfig.json
+/Users/burhanorucov/Documents/STEP/EntityFramework/DataTransferProject/DataTransferProject/bin/Debug/net9.0/DataTransferProject.dll
+/Users/burhanorucov/Documents/STEP/EntityFramework/DataTransferProject/DataTransferProject/bin/Debug/net9.0/DataTransferProject.pdb
+/Users/burhanorucov/Documents/STEP/EntityFramework/DataTransferProject/DataTransferProject/obj/Debug/net9.0/DataTransferProject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/burhanorucov/Documents/STEP/EntityFramework/DataTransferProject/DataTransferProject/obj/Debug/net9.0/DataTransferProject.AssemblyInfoInputs.cache
+/Users/burhanorucov/Documents/STEP/EntityFramework/DataTransferProject/DataTransferProject/obj/Debug/net9.0/DataTransferProject.AssemblyInfo.cs
+/Users/burhanorucov/Documents/STEP/EntityFramework/DataTransferProject/DataTransferProject/obj/Debug/net9.0/DataTransferProject.csproj.CoreCompileInputs.cache
+/Users/burhanorucov/Documents/STEP/EntityFramework/DataTransferProject/DataTransferProject/obj/Debug/net9.0/DataTransferProject.dll
+/Users/burhanorucov/Documents/STEP/EntityFramework/DataTransferProject/DataTransferProject/obj/Debug/net9.0/refint/DataTransferProject.dll
+/Users/burhanorucov/Documents/STEP/EntityFramework/DataTransferProject/DataTransferProject/obj/Debug/net9.0/DataTransferProject.pdb
+/Users/burhanorucov/Documents/STEP/EntityFramework/DataTransferProject/DataTransferProject/obj/Debug/net9.0/DataTransferProject.genruntimeconfig.cache
+/Users/burhanorucov/Documents/STEP/EntityFramework/DataTransferProject/DataTransferProject/obj/Debug/net9.0/ref/DataTransferProject.dll
